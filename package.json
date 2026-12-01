@@ -1,0 +1,13 @@
+{
+  "name": "cyber-sheep-party-games",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Two playful browser demos: tap-to-race cyber sheep and spot-the-sheep visual challenges.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "standalone": "node build-standalone.mjs",
+    "check": "node --check docs/app.js && node --check docs/engine.js && node --check docs/art.js"
+  }
+}
